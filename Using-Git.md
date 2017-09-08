@@ -13,15 +13,18 @@ $ git clone https://github.com/princox/iOSStudy.git
 
 자 그럼 시작할게요.
 
-### 1. Local PC에 설치된 global Git Config에 내 email 설정하기
+
+## 1. Local PC에 설치된 global Git Config에 내 email 설정하기
 ```
 $ git config --global user.email "your_github_email_address@xxxx.com"
 ```
-### 2. Local PC의 Git Config에 등록된 user email 확인하기
+
+## 2. Local PC의 Git Config에 등록된 user email 확인하기
 ```
 $ git config user.email
 ```
-### 3. Github에 저장된 저장소를 내 Local PC에 복제해오기
+
+## 3. Github에 저장된 저장소를 내 Local PC에 복제해오기
 옵션 없이 하면 master branch를 복제해서 온다.
 ```
 $ git clone <remote_repo>
@@ -35,7 +38,8 @@ $ git clone -b <branch_name> <remote_repo>
 그리고 만약 복제해오는 repository가 private 저장소이면 username과 password를 입력하라고 할 것입니다. (이때 해당 repo에 등록된 이용자만 복제해올 수 있습니다.)
 
 하지만 public(전세계 모두가 볼 수 있는)으로 만들어진 repo라면 따로 인증과정 없이 바로 복제해옵니다.
-### 4. branch 생성하기
+
+## 4. branch 생성하기
 이렇게 Github에 올라와있는 repo를 제 Local PC로 복제해왔습니다. 그리고 cd 명령어로 해당 디렉토리에 들어가서 ls -al 명령어를 쳐보면 .git이라는 디렉토리가 있을거에요. 그곳에 해당 저장소에 대한 정보들이 있습니다. 
 
 저희 repository 기준으로 iOSStudy라는 디렉토리 안에 .git이라는 directory가 있다면 그곳에서 다음 명령어를 입력해 봅시다.
@@ -64,7 +68,7 @@ $ git checkout devming
 
 그리고 git branch 명령어를 치면 자신의 브랜치(여기서는 devming)이라는 이름에 초록색이 칠해지고 master는 검정색이 된 것을 볼 수 있을 겁니다.
 
-### 5. 원격 저장소 확인하기
+## 5. 원격 저장소 확인하기
 git과 github는 다릅니다. git은 일단 가장 이해하기 쉽게 말하자면 "Local PC에서 사용하는 소스 버전관리 툴"이라고 생각하시고, github는 Github라는 클라우드 서비스에 git을 이용하여 관리한 소스를 업로드하여 서로 공유하는 협업 툴 서비스(? 말이 좀 이상하지만 대충 아시겠죠?)라고 이해하시면 됩니다. github는 말그대로 Git과 hub(뭐 연결해주는 허브 그런거요)의 말을 합친거라고 생각하면 이해하기 쉽습니다.
 
 이 이야기를 한 이유는 git에서 github에 업로드를 하기 전에 둘의 차이점을 아셔야할 것 같아 적었습니다. 그럼 지금까지 Local PC에서 했던 브랜치 만들고 뭐 그런것 들을 github에 올려주도록 하겠습니다. 그럼 현재 Local PC에 저장되어 있는 원격 저장소의 주소를 알아보겠습니다. 
@@ -88,7 +92,7 @@ $ git remote add <remote_repo>
 ```
 입니다. (지금은 할 필요 없어요.)
 
-### 6. Github 원격 저장소에 내 변경사항들을 모두 올려버리기(PUSH)
+## 6. Github 원격 저장소에 내 변경사항들을 모두 올려버리기(PUSH)
 push는 소스를 수정하거나, 새로운 브랜치를 만드는 등 변동사항이 있고, 그것을 모두가 공유하는 Github에 올리고 싶을 때 사용하는 명령입니다.
 ```
 $ git push <remote_name> <branch_name>
@@ -104,7 +108,7 @@ $ git push origin devming
 
 <hr>
 
-### 7. add - commit - push
+## 7. add - commit - push
 우선 위의 과정으로 Local PC에 소스 이력을 저장하고, github에 업로드한다고 보면 되겠습니다.
 ```
 $ git add <files or directories>
