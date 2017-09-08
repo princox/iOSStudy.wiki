@@ -16,7 +16,7 @@ $ git clone https://github.com/princox/iOSStudy.git
 
 ## 1. Local PC에 설치된 global Git Config에 내 email 설정하기
 ```
-$ git config --global user.email "your_github_email_address@xxxx.com"
+$ git config --global user.email <"your_github_email_address@xxxx.com">
 ```
 
 ## 2. Local PC의 Git Config에 등록된 user email 확인하기
