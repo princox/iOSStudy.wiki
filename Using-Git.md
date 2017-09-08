@@ -141,7 +141,6 @@ $ git push origin devming
 일단 제가 보기에 괜찮아보이는 사이트는 
 - http://learnbranch.urigit.com/
 - https://rogerdudler.github.io/git-guide/index.ko.html
-여기들 들어가보시면 좋을 듯 합니다.
 
 구글링으로 더 자세한 내용들 확인해보시고 또 필요한 내용 업데이트 할게요.
 
