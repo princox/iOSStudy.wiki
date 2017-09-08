@@ -1,1 +1,5 @@
-Welcome to the iOSStudy wiki!
+iOS 앱개발 스터디 자료입니다!
+
+공유하고 싶은 내용을 위키에 적읍시다!
+
+
