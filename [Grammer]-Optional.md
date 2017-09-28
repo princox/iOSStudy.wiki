@@ -62,7 +62,7 @@ if let x = display?.text?.hashValue {  // 중간에 nil값이 있다면 그냥 n
 }
 ```
 
-## Operator **??** 너가 nil이라면 무조건 default로 이 녀석을 선택하겠다.
+## Operator **??** ==> "너가 nil이라면 무조건 default로 이 녀석을 선택하겠다."
 ??연산자는 A ?? B 와 같은 형식으로 사용한다. 여기서 A는 Optional 변수이다.
 "A가 nil일 때는 B를 기본 값으로 사용하겠다." 라는 의미이다.
 ```swift
